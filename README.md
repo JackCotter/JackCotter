@@ -1,6 +1,4 @@
 # Hi, Welcome to my profile!
-
-Fifth year Software Engineer at UVic
   
 Check out the following projects!
 
