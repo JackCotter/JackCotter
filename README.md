@@ -2,7 +2,7 @@
   
 Check out the following projects!
 
- - [Music Collaboration Platform](https://github.com/JackCotter/music)
+ - [Terraform Secure Pipeline](https://github.com/JackCotter/terraform-secure-pipeline)
 
  - UVic Rocketry's [Ground-Support System](https://github.com/UVicRocketry/Ground-Support) 💻 📻
 
